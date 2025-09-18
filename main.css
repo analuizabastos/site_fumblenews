@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Bangers&display=swap');
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    padding: 16px 0;
+    background-color:#a12702;
+    color:#ecf0f1;
+    font-family: 'Bangers', sans-serif;
+    letter-spacing: 3px;
+}
+
+header h1{
+    font-size:50px;
+    margin-left: 50px;
+}
+
+header nav li {
+    display: inline;
+    margin-left: 16px;
+    font-size: 18px;
+}
+
+header nav li a{
+    color:#ecf0f1;
+    text-decoration: none;
+}
+
+header .container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#news {
+    display: flex;
+}
+.P img{
+    height: 160px;
+    width: 250px; 
+    flex-direction: column;
+}
+
+.articleP{
+    padding: 20px;
+    align-items: center;
+}
+.articleG img{
+    height: 600px;
+    margin: 20px 0 0 20PX;
+}
+
+section{
+    padding: 24px 0;
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+section h2{
+    font-family: 'Bangers', sans-serif;
+    letter-spacing: 3px;
+    color:#a12702;
+    margin-bottom: 16px;
+    margin-left: 20px; 
+    margin-top: 10px;
+
+}
+
+section h3{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color:black;
+    margin-bottom: 16px;
+    margin-left: 0px; 
+
+}
+/*.articleG{
+    flex: 2;
+}
+
+.articlesP{
+    flex: 1;
+}*/
