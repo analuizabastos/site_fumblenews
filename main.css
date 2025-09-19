@@ -5,14 +5,22 @@
     margin: 0;
     padding: 0;
 }
+    
+.web{
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #fff;
+}
 
 header{
-    padding: 16px 0;
+    padding: 20px 0;
     background-color:#a12702;
     color:#ecf0f1;
     font-family: 'Bangers', sans-serif;
     letter-spacing: 3px;
 }
+
 
 header h1{
     font-size:50px;
@@ -21,7 +29,7 @@ header h1{
 
 header nav li {
     display: inline;
-    margin-left: 16px;
+    margin-left: 5px;
     font-size: 18px;
 }
 
@@ -34,30 +42,41 @@ header .container{
     display: flex;
     align-items: center;
     justify-content: space-between;
+    margin-right: 20px;
 }
 
 #news {
     display: flex;
-}
-.P img{
-    height: 160px;
-    width: 250px; 
-    flex-direction: column;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
 }
 
-.articleP{
-    padding: 20px;
-    align-items: center;
+.articleG {
+    flex: 2;
 }
-.articleG img{
-    height: 600px;
-    margin: 20px 0 0 20PX;
+
+.P img {
+    width: 50%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.articleP {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    margin-bottom: 10px;
+}
+
+.articleG img {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
 }
 
 section{
-    padding: 24px 0;
-    margin-left: 20px;
-    margin-top: 10px;
+    padding: 20px 0px 10px 0;
 }
 
 section h2{
@@ -65,22 +84,142 @@ section h2{
     letter-spacing: 3px;
     color:#a12702;
     margin-bottom: 16px;
-    margin-left: 20px; 
     margin-top: 10px;
+    font-size: 40px;
 
+}
+
+#spgame .container{
+    gap: 30px;
+}
+
+#spgame .container a{
+    text-decoration: none;
+    color:#a12702;
+}
+#spgame .container p{
+    width: 500px;
+    flex-shrink: 0;
 }
 
 section h3{
     font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
     color:black;
-    margin-bottom: 16px;
-    margin-left: 0px; 
-
-}
-/*.articleG{
-    flex: 2;
+    margin-bottom: 8px; 
+    font-size: 32px;
 }
 
-.articlesP{
-    flex: 1;
-}*/
+section h4{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: black;
+    margin-bottom: 20px;
+    text-decoration: none;
+}
+
+#spgame{
+    display: flex;
+    margin-top: 50px;
+}
+
+.sp{
+    width: 600px;
+    height: auto;
+    border-color: #a12702;
+    border-style: groove;
+    border-radius: 10px;
+}
+
+#spgame .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+#about {
+    margin-top: 50px;
+}
+
+#about .container {
+    display: flex;
+    flex-direction: column;
+}
+
+#about .container h2,
+#about .container p {
+    margin-bottom: 10px;
+}
+
+#about .container h2 {
+    background-color: #a12702;
+    color: #ecf0f1;
+}
+
+#contact .container{
+    display:block;
+}
+
+.contact-methods {
+    display: flex;
+    justify-content: space-between;
+}
+
+form input,
+form textarea,
+form select,
+form button {
+    display: block;
+    width: 320px;
+    margin-bottom: 8px;
+    padding: 8px;
+}
+
+form textarea{
+    resize: none;
+    height: 180px;
+}
+
+form button {
+    background-color:#a12702;
+    color:#ecf0f1;
+    border:none;
+    cursor:pointer;
+}
+
+form button:hover {
+    background-color: #a1270283;
+}
+
+input:focus, textarea:focus {
+    outline-color:#a12702;
+}
+
+.social-links img {
+    height: 24px;
+}
+
+.social-links li{
+    display: inline;
+    margin-right: 8px;
+}
+
+.social-links li a {
+    text-decoration: none;
+}
+
+
+.contact-methods h3{
+    font-family: 'Bangers';
+    color: #a12702;
+    margin-bottom: 20px;
+    text-decoration: none;
+}
+
+
+
+
+footer{
+    padding: 20px 0 20px 20px;;
+    background-color:#a12702;
+    color:#ecf0f1;
+    font-family:'Times New Roman', Times, serif;
+}
